@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're in · Jonjo Shelvey live masterclass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="v2.css">
+<style>
+  .steps { display: grid; gap: 14px; margin-top: 30px; }
+  .step { display: flex; gap: 18px; align-items: flex-start; background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .step .n { flex: none; width: 42px; height: 42px; border-radius: 50%; background: var(--red); display: grid; place-items: center; font: 400 22px "Anton", sans-serif; }
+  .step h3 { margin: 0 0 4px; font-size: 19px; }
+  .step p { margin: 0 0 12px; color: var(--muted); font-size: 16px; }
+  .video { position: relative; aspect-ratio: 16/9; border-radius: var(--radius); overflow: hidden; background: #000; }
+  .video img { width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+  .video .play { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
+  .video .play b { display: grid; place-items: center; width: 78px; height: 78px; border-radius: 50%; background: var(--red); font-size: 28px; margin: 0 auto 12px; }
+</style>
+</head>
+<body>
+<div class="ribbon">Proposal draft for Jonjo's team · date, times and copy to confirm before going live</div>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Jonjo <span>Shelvey</span></a></div></header>
+
+<main class="pad">
+  <div class="wrap" style="max-width:820px">
+    <span class="live-pill"><span class="live-dot"></span>Seat saved</span>
+    <h1 class="display" style="font-size:clamp(48px,8vw,96px);margin:18px 0 12px">You're in<span id="nm"></span>.</h1>
+    <p class="muted" style="font-size:19px;margin:0 0 30px">Thursday 11 December · 7pm UK · 11pm Dubai. Four quick things so you get the most out of it.</p>
+
+    <div class="video">
+      <img src="https://jonjoshelvey.com/img/optimized/hero-4-960.webp" alt="">
+      <div class="play"><div><b>▶</b><strong>A 60-second message from Jonjo</strong><br><span class="muted">Video to record: what to bring and what he'll cover</span></div></div>
+    </div>
+
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h3>Put it in your calendar</h3><p>It's live, and the Q&amp;A only happens on the night.</p>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Live%20masterclass%20with%20Jonjo%20Shelvey&dates=20261211T190000Z/20261211T200000Z&details=Free%20live%20masterclass.%20The%20link%20comes%20by%20email%20and%20WhatsApp.">Add to Google Calendar</a></div></div>
+      <div class="step"><div class="n">2</div><div><h3>Join the WhatsApp reminders</h3><p>One reminder the day before, one an hour before, and the live link. Nothing else.</p>
+        <a class="btn btn-ghost btn-sm" href="#">Join the reminder channel</a></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Send your question in now</h3><p>Jonjo picks questions to answer by name on the night. Agents, trials, getting released, moving abroad: anything.</p>
+        <a class="btn btn-ghost btn-sm" href="#">Send my question</a></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Bring a teammate</h3><p>Know someone who should hear this? Send them the link.</p>
+        <a class="btn btn-gold btn-sm" href="#" onclick="navigator.share ? navigator.share({title:'Free live masterclass with Jonjo Shelvey', url: location.origin + location.pathname.replace('thanks.html','index.html')}) : null; return false">Share the masterclass</a></div></div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><span>© Jonjo Shelvey · The Professional Mindset</span></div></footer>
+<script>try { const n = localStorage.getItem("mc_name") || new URLSearchParams(location.search).get("name"); if (n) document.getElementById("nm").textContent = ", " + n } catch (_) {}</script>
+</body>
+</html>
